@@ -23,9 +23,9 @@ Assuming you have an `integration/X.Y.Z` branch off `master` that is being consi
 Assuming you have an `integration/X.Y.Z` branch off `master` that has been prepared for release:
 1. Submit the `integration/X.Y.Z` branch as a pull request into `master` taking care to document the unittest and Read the Docs artifacts from testing.
 1. Merge changes back into `master` **without squashing**.
-1. Delete the `integration/X.Y.Z` branch.
 1. Create and push an annotated `vX.Y.Z` tag onto the resulting commit (this is done from the command line; e.g. `git tag -a vX.Y.Z -m "vX.Y.Z"` and `git push origin tag vX.Y.Z`).
 1. Run the `pypi.yml` GitHub workflow (in the GitHub GUI) from the `vX.Y.Z` tag. PyPI (or TestPyPI) publishing jobs will wait for an approval before starting.
+1. Delete the `integration/X.Y.Z` branch.
 1. Check Read the Docs to ensure build was triggered and successful and that "Admin > Settings > Default branch" is properly unset.
 
 # Run Tests
