@@ -1,12 +1,12 @@
 # Starting a new release
 1. Create a new `integration/X.Y.Z` branch off `master`.
-1. Switch to this branch and update `__version_number` in `sarpy/__about__.py` to `X.Y.Z.dev0`
+1. Switch to this branch and update `__version_number` in `sarpy/__about__.py` to `X.Y.Za0`
 1. In Read the Docs, change Admin > Settings > Default branch to `integration/X.Y.Z`
 
 # Adding new content
 1. Create pull requests that target `integration/X.Y.Z`.
 1. Before merging each pull request, verify that:
-   - the development release segment of `__version_number` in `sarpy/__about__.py` is incremented (e.g. `X.Y.Z.dev1` etc.)
+   - the pre-release segment of `__version_number` in `sarpy/__about__.py` is incremented (e.g. `X.Y.Za1` etc.)
    - `CHANGELOG.md` is updated as appropriate
 1. Branches merged into `integration/X.Y.Z` should be squashed.
 
